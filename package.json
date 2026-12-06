@@ -29,7 +29,7 @@
     "network-address": "^1.1.2",
     "prettier-bytes": "^1.0.4",
     "readable-stream-clone": "^0.0.7",
-    "sharp": "^0.32.5"
+    "sharp": "^0.35.5"
   },
   "description": "Javascript library for Internet Archive Decentralized Web project: Transport",
   "devDependencies": {
