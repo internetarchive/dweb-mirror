@@ -18,10 +18,10 @@
     "async": "^3.2.4",
     "child_process": "^1.0.2",
     "debug": "^4.3.4",
-    "express": "^4.18.2",
+    "express": "^5.3.0",
     "getopts": "^2.3.0",
     "glob": "^8.1.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^5.5.1",
     "level": "^8.0.0",
     "morgan": "^1.10.0",
     "multicast-dns": "^7.2.5",
@@ -29,7 +29,7 @@
     "network-address": "^1.1.2",
     "prettier-bytes": "^1.0.4",
     "readable-stream-clone": "^0.0.7",
-    "sharp": "^0.32.5"
+    "sharp": "^0.35.6"
   },
   "description": "Javascript library for Internet Archive Decentralized Web project: Transport",
   "devDependencies": {
